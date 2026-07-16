@@ -4,35 +4,43 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>产品中心 | 内蒙古新石商贸</title>
-<meta name="description" content="煤矸石、高岭岩、煅烧高岭土、膨润土、紫木节土、电厂炉渣——六大核心非金属矿产品，化学成分详情与应用领域。">
-<link rel="icon" href="../images/logo.png">
+<meta name="description" content="煤矸石、高岭岩、煅烧高岭土、膨润土、紫木节土与电厂炉渣六大核心非金属矿产品，提供化学成分与应用领域信息。">
+<meta name="theme-color" content="#f3f0ea">
+<link rel="icon" href="images/logo.webp">
 <link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content">跳到主要内容</a>
+
 <header class="site-header">
-  <a href="index.html" class="logo">
-    <img src="../images/logo.png" alt="新石商贸 Logo">
+  <a href="index.html" class="logo" aria-label="新石商贸首页">
+    <img src="images/logo.webp" alt="" width="56" height="48">
+    <span class="brand-lockup"><strong>新石商贸</strong><small>XIN SHI TRADE</small></span>
   </a>
-  <nav>
+  <nav aria-label="主导航">
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html">首页</a></li>
-      <li><a href="products.html" class="active">产品中心</a></li>
+      <li><a href="products.html" class="active" aria-current="page">产品中心</a></li>
       <li><a href="gallery.html">媒体中心</a></li>
       <li><a href="index.html#strength">公司实力</a></li>
       <li><a href="index.html#coverage">业务版图</a></li>
-      <li><a href="index.html#contact">联系我们</a></li>
+      <li><a href="index.html#contact" class="nav-contact">联系我们</a></li>
     </ul>
   </nav>
-  <button class="nav-toggle" id="navToggle" aria-label="打开菜单">
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="打开菜单" aria-controls="navLinks" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
 </header>
 
-<section class="page-hero">
-  <div class="container">
-    <p class="hero-eyebrow" style="color: var(--color-accent); margin-bottom: 1rem;">PRODUCTS &nbsp;/&nbsp; 产品中心</p>
-    <h1 class="page-hero-title">无论您是深耕陶瓷美学，还是筑造耐材基石，新石商贸都有精准匹配的骨料为您赋能</h1>
+<main id="main-content">
+<section class="page-hero product-page-hero">
+  <div class="container page-hero-inner">
+    <p class="page-kicker">产品中心 <span>PRODUCT PORTFOLIO</span></p>
+    <h1 class="page-hero-title">用清晰数据，匹配您的产线需求</h1>
+    <p class="page-hero-sub">覆盖陶瓷、耐火、玻纤、煅烧与化工等应用场景，提供可核验的成分信息与定制加工服务。</p>
+    <a href="index.html#contact" class="hero-text-link dark-link">提交规格与用量 <span aria-hidden="true">↗</span></a>
   </div>
 </section>
 
@@ -44,7 +52,7 @@
       <!-- Product 1 -->
       <article class="product-card reveal">
         <div class="card-media">
-          <img src="../images/product1.png" alt="煤矸石">
+          <img src="images/product1.webp" alt="煤矸石" width="501" height="315" loading="lazy" decoding="async">
         </div>
         <div class="card-body">
           <span class="card-tag">Coal Gangue</span>
@@ -74,7 +82,7 @@
       <!-- Product 2 -->
       <article class="product-card reveal">
         <div class="card-media">
-          <img src="../images/product2.png" alt="高岭岩">
+          <img src="images/product2.webp" alt="高岭岩" width="504" height="312" loading="lazy" decoding="async">
         </div>
         <div class="card-body">
           <span class="card-tag">Kaolin Rock</span>
@@ -103,7 +111,7 @@
       <!-- Product 3 -->
       <article class="product-card reveal">
         <div class="card-media">
-          <img src="../images/product3.png" alt="煅烧高岭土">
+          <img src="images/product3.webp" alt="煅烧高岭土" width="501" height="321" loading="lazy" decoding="async">
         </div>
         <div class="card-body">
           <span class="card-tag">Calcined Kaolin</span>
@@ -133,7 +141,7 @@
       <!-- Product 4 -->
       <article class="product-card reveal">
         <div class="card-media">
-          <img src="../images/product4.png" alt="膨润土">
+          <img src="images/product4.webp" alt="膨润土" width="510" height="318" loading="lazy" decoding="async">
         </div>
         <div class="card-body">
           <span class="card-tag">Bentonite</span>
@@ -159,7 +167,7 @@
       <!-- Product 5 -->
       <article class="product-card reveal">
         <div class="card-media">
-          <img src="../images/product5.png" alt="紫木节土">
+          <img src="images/product5.webp" alt="紫木节土" width="507" height="314" loading="lazy" decoding="async">
         </div>
         <div class="card-body">
           <span class="card-tag">Purple Wood-node Clay</span>
@@ -189,7 +197,7 @@
       <!-- Product 6 -->
       <article class="product-card reveal">
         <div class="card-media">
-          <img src="../images/product6.png" alt="电厂炉渣（高铝质）">
+          <img src="images/product6.webp" alt="电厂炉渣（高铝质）" width="510" height="315" loading="lazy" decoding="async">
         </div>
         <div class="card-body">
           <span class="card-tag">Power Plant Slag, High-Alumina</span>
@@ -220,12 +228,12 @@
 
     <div class="scenario-grid">
       <div class="scenario-card reveal">
-        <span class="scenario-index">Scenario 01</span>
+        <span class="scenario-index">耐火材料</span>
         <h3>重型耐材原料筑器</h3>
         <p>矿床赋存于煤系地层中，矿石耐火度高达 1200℃-1950℃，为窑炉安全提供顶级骨料。</p>
       </div>
       <div class="scenario-card reveal">
-        <span class="scenario-index">Scenario 02</span>
+        <span class="scenario-index">陶瓷原料</span>
         <h3>精工陶瓷原料瓶</h3>
         <p>原料具有高活性、高白度、孔隙率和遮盖率高、容重小等优点，提供定制化加工，完美契合陶瓷配方。</p>
       </div>
@@ -244,48 +252,48 @@
     <div class="video-carousel">
       <div class="video-carousel-item">
         <div class="video-card">
-          <video controls preload="metadata" poster="../videos/factory1.png">
-            <source src="../videos/factory1.mp4#t=0.001" type="video/mp4">
+          <video controls preload="none" poster="videos/factory1.webp">
+            <source src="videos/factory1.mp4#t=0.001" type="video/mp4">
           </video>
           <p class="video-caption">生产线实拍 · 01</p>
         </div>
       </div>
       <div class="video-carousel-item">
         <div class="video-card">
-          <video controls preload="metadata" poster="../videos/factory2.png">
-            <source src="../videos/factory2.mp4#t=0.001" type="video/mp4">
+          <video controls preload="none" poster="videos/factory2.webp">
+            <source src="videos/factory2.mp4#t=0.001" type="video/mp4">
           </video>
           <p class="video-caption">生产线实拍 · 02</p>
         </div>
       </div>
       <div class="video-carousel-item">
         <div class="video-card">
-          <video controls preload="metadata" poster="../videos/factory4.png">
-            <source src="../videos/factory4.mp4#t=0.001" type="video/mp4">
+          <video controls preload="none" poster="videos/factory4.webp">
+            <source src="videos/factory4.mp4#t=0.001" type="video/mp4">
           </video>
           <p class="video-caption">生产线实拍 · 04</p>
         </div>
       </div>
       <div class="video-carousel-item">
         <div class="video-card">
-          <video controls preload="metadata" poster="../videos/factory6.png">
-            <source src="../videos/factory6.mp4#t=0.001" type="video/mp4">
+          <video controls preload="none" poster="videos/factory6.webp">
+            <source src="videos/factory6.mp4#t=0.001" type="video/mp4">
           </video>
           <p class="video-caption">生产线实拍 · 06</p>
         </div>
       </div>
       <div class="video-carousel-item">
         <div class="video-card">
-          <video controls preload="metadata" poster="../videos/factory8.png">
-            <source src="../videos/factory8.mp4#t=0.001" type="video/mp4">
+          <video controls preload="none" poster="videos/factory8.webp">
+            <source src="videos/factory8.mp4#t=0.001" type="video/mp4">
           </video>
           <p class="video-caption">生产线实拍 · 08</p>
         </div>
       </div>
       <div class="video-carousel-item">
         <div class="video-card">
-          <video controls preload="metadata" poster="../videos/promo3.png">
-            <source src="../videos/promo3.mp4#t=0.001" type="video/mp4">
+          <video controls preload="none" poster="videos/promo3.webp">
+            <source src="videos/promo3.mp4#t=0.001" type="video/mp4">
           </video>
           <p class="video-caption">企业宣传实拍 · 03</p>
         </div>
@@ -299,11 +307,12 @@
 </section>
 
 <section class="cta-banner">
-  <span class="section-eyebrow">Get in Touch</span>
   <h2 class="section-title">需要定制化的矿产解决方案？</h2>
-  <p class="section-desc" style="margin-bottom: 2rem;">联系我们的专业团队，获取检测报告与报价方案。</p>
+  <p class="section-desc">联系我们的专业团队，获取检测报告与报价方案。</p>
   <a href="index.html#contact" class="btn btn-accent">联系我们</a>
 </section>
+
+</main>
 
 <footer class="site-footer">
   <div class="container footer-grid">
@@ -316,8 +325,8 @@
       <h4>联系方式</h4>
       <ul>
         <li class="footer-contact-person">联系人：蔡昌焰</li>
-        <li>销售热线：15381807566</li>
-        <li>化验检测分析：17779885454</li>
+        <li>销售热线：<a href="tel:15381807566">15381807566</a></li>
+        <li>化验检测分析：<a href="tel:17779885454">17779885454</a></li>
       </ul>
     </div>
     <div>
@@ -325,6 +334,8 @@
       <ul>
         <li><a href="index.html">首页</a></li>
         <li><a href="products.html">产品中心</a></li>
+        <li><a href="gallery.html">媒体中心</a></li>
+        <li><a href="privacy.html">隐私说明</a></li>
       </ul>
     </div>
   </div>
@@ -334,23 +345,5 @@
   </div>
 </footer>
 
-<script>
-  const navToggle = document.getElementById('navToggle');
-  const navLinks = document.getElementById('navLinks');
-  navToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('open');
-  });
-
-  const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
-
-  document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
-</script>
 </body>
 </html>
